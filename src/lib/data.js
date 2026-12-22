@@ -102,11 +102,11 @@ export const projects = [
     en: {
       name: 'Trust Issues The Brand',
       category: 'E-commerce / Fashion',
-      focus: 'Brand, storefront and store management built in-house',
-      overview: 'Our own slogan t-shirt brand, sold through an online store we designed and built from scratch in Greek and English.',
+      focus: 'Custom storefront and store management, designed and built by ZYXEN',
+      overview: 'Slogan t-shirt brand with an online store we designed and built from scratch, in Greek and English.',
       challenge: 'A small clothing brand needs a storefront with its own character, and a simple way to run products, stock and orders without a team behind it.',
       solution: 'We built a custom store on Next.js: product pages with sizes and stock, checkout, customer accounts, coupons, reviews, back-in-stock alerts and a newsletter, with an admin area for orders, products and stock.',
-      results: 'A live store that we own and run ourselves, from the first sketch of the brand to the orders it takes today.'
+      results: 'A live store built end to end by ZYXEN, from the storefront design to the tools the brand uses to run its orders.'
     }
   },
   {
