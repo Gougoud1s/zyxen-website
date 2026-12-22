@@ -24,6 +24,7 @@ The website is in English, with Greek pages for the main services.
 - [Portfolio](https://www.zyxen.gr/projects): Each project explains the studio's contribution; inclusion does not imply full project ownership.
 - [LED7](https://www.zyxen.gr/projects/led7): Ongoing e-commerce support, technical SEO review and Google Ads management.
 - [Artisti Shop](https://www.zyxen.gr/projects/artistishop): Existing-store support, Google Ads review and Merchant Center diagnostics.
+- [Trust Issues The Brand](https://www.zyxen.gr/projects/trust-issues): ZYXEN's own clothing brand; online store designed and built in-house on Next.js.
 - [IPS](https://www.zyxen.gr/projects/ips): Content architecture and technical implementation contribution. Lead agency: Redirect.
 
 ## Company

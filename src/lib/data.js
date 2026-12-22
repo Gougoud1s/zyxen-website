@@ -92,6 +92,24 @@ export const projects = [
     }
   },
   {
+    slug: 'trust-issues',
+    url: 'https://trustissues.gr/',
+    image: '/projects/trust-issues.webp',
+    imageWidth: 1280,
+    imageHeight: 800,
+    tech: ['Next.js', 'React', 'PostgreSQL', 'Vercel'],
+    previewType: 'browser',
+    en: {
+      name: 'Trust Issues The Brand',
+      category: 'E-commerce / Fashion',
+      focus: 'Brand, storefront and store management built in-house',
+      overview: 'Our own slogan t-shirt brand, sold through an online store we designed and built from scratch in Greek and English.',
+      challenge: 'A small clothing brand needs a storefront with its own character, and a simple way to run products, stock and orders without a team behind it.',
+      solution: 'We built a custom store on Next.js: product pages with sizes and stock, checkout, customer accounts, coupons, reviews, back-in-stock alerts and a newsletter, with an admin area for orders, products and stock.',
+      results: 'A live store that we own and run ourselves, from the first sketch of the brand to the orders it takes today.'
+    }
+  },
+  {
     slug: 'flameverse',
     leadAgency: { name: 'Career Flame', url: 'https://careerflame.gr' },
     url: 'https://www.flameverse.ai/',

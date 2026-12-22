@@ -26,6 +26,19 @@ export const projectStories = {
     caption: 'The Artisti Shop storefront: clothing, footwear and accessories across a multi-brand catalogue.',
     offer: 'commerce',
   },
+  'trust-issues': {
+    headline: 'Our own clothing brand, on a store we built from scratch.',
+    context: 'Trust Issues The Brand sells slogan t-shirts: heavyweight tees with a heart on the chest and loud words on the back. It is ZYXEN’s own brand, so we are both the studio and the client.',
+    need: 'The brand needed a storefront that looks like nothing else in its category, in Greek and English, and a way to run the shop day to day: add products, track stock by size, handle orders and stay in touch with customers.',
+    work: [
+      { title: 'Brand and storefront', text: 'The look of the brand and a custom storefront built on Next.js, with product pages, sizes, stock and checkout.' },
+      { title: 'Customer features', text: 'Customer accounts, coupons, product reviews, back-in-stock alerts and a newsletter sign-up.' },
+      { title: 'Store management', text: 'An admin area for orders, products, stock, coupons, reviews and newsletters, including printable packing slips.' },
+    ],
+    outcome: 'Trust Issues is live and taking orders. Unlike our support work for other retailers, this store is ours from end to end: the brand, the design, the code and the daily running of the shop.',
+    caption: 'The Trust Issues The Brand storefront: slogan t-shirts on a store designed and built by ZYXEN.',
+    offer: 'commerce',
+  },
   flameverse: {
     headline: 'Backend engineering for an AI career guidance platform.',
     context: 'FlameVerse AI, built by Career Flame, rethinks career guidance as an interactive experience. Users play through story-driven missions and career hubs, and their choices are analysed by AI to suggest emerging and lesser-known roles.',

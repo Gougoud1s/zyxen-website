@@ -34,6 +34,9 @@ const framing = {
   // At 1280px LED7's top menu wraps onto a second line; 1440x900 keeps the same 16:10 shape.
   led7: { hideText: /Κέρδισε 5%/, viewport: { width: 1440, height: 900 } },
   artistishop: { hideText: /We use cookies to improve/ },
+  // The home page opens with a logo intro; the shop page shows the products straight away.
+  // .snow is the Christmas effect, which would date the shot.
+  'trust-issues': { path: '/shop', hide: ['.snow'] },
   paxisarkia: { hideText: /Κατεβάστε την εφαρμογή/ },
   dannemann: { hide: ['.age-popup'] },
   // The hero is a 79s video; at 22s it shows the aerial view of the pools with no title over it.
